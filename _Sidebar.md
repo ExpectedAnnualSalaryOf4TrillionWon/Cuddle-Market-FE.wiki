@@ -2,7 +2,7 @@
 - [Cuddle Market](Home)
 
 ## TEAM: 희망연봉 4조
-- [Team Members](Worklog)
+- [Team](Team)
 - [Frontend Team Rule](Team-Rule)
 
 
