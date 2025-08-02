@@ -1,6 +1,6 @@
 ## About Project
 - [Cuddle Market](Home)
-- [Stack](Team-Rule)
+- [Stack](Stack)
 
 ## TEAM: 희망연봉 4조
 - [Team Members](Worklog)
