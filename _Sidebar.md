@@ -1,7 +1,13 @@
-# 홈
+# About Project
 
-- [Worklog](Worklog)
-- [Team Rule](Team-Rule)
+- [Cuddle Market](Worklog)
+- [Stack](Team-Rule)
+
+# TEAM: expected annual salary of 4 trillion
+
+- [Team Members](Worklog)
+- [Frontend Team Rule](Team-Rule)
+
 
 ## 기획
 
