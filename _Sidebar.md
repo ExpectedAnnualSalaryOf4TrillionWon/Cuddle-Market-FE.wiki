@@ -1,9 +1,9 @@
-# About Project
+## About Project
 
 - [Cuddle Market](Home)
 - [Stack](Team-Rule)
 
-# TEAM: expected annual salary of 4 trillion
+## TEAM: expected annual salary of 4 trillion
 
 - [Team Members](Worklog)
 - [Frontend Team Rule](Team-Rule)
