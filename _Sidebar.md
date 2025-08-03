@@ -1,5 +1,5 @@
-## About Project
-- [Cuddle Market](Home)
+## Cuddle Market
+- [About](Home)
 
 ## TEAM: 희망연봉 4조
 - [Team](Team)
