@@ -38,7 +38,7 @@
 
 ### Commit message 컨벤션
 커밋 메시지는 현재까지의 수정사항을 **한눈에 파악 가능하게** 작성합니다.  <br>
-한 줄만 작성해도 설명이 충분하다면 제목 한줄로도 괜찮습니다.<br> 하지만 어떤 변경 사항이 있는지 맥락과 설명이 필요하다면 vim을 활용하여 본문을 작성할 수 있습니다. <br>
+한 줄만 작성해도 설명이 충분하다면 제목 한줄로도 괜찮습니다.<br> 하지만 어떤 변경 사항이 있는지 맥락과 설명이 필요하다면 본문을 작성할 수 있습니다. <br>
 다음은 제목과 본문을 작성하는 규칙입니다.
 
 1. 커밋 타입 외에는 한국어로 내용 작성해주세요.
@@ -71,4 +71,18 @@ init | 초기화 관련 작업
 !BREAKING CHANGE | 커다란 API 변경의 경우
 !HOTFIX | 급하게 치명적인 버그를 고쳐야 하는 경우
 
+### 네이밍 컨벤션
+
+타입 | 예시
+-- | --
+상수(Constant) | SCREAMING_SNAKE_CASE (MAX_VALUE, API_URL)
+Boolean 변수 | is접두사 (isActive)
+일반 변수, 함수 | camelCase 사용 (userName, itemList)
+컴포넌트 | PascalCase (UserCard, LoginForm)
+커스텀 훅 | use + PascalCase (useScroll, useAuth)
+배열 | 복수형 사용 (users, items)
+객체 | 단수형 사용 (user, item)
+이벤트 핸들러 | handle 접두사 (handleSubmit)
+비동기 함수 | fetch 접두사 (fetchDat)
+타입스크립트 | type
 
