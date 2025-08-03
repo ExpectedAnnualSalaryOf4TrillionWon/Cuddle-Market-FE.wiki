@@ -8,7 +8,7 @@
 ## 🌱 Team Member
 ### 강주현
 [![position](https://img.shields.io/badge/github-jjub0217-blue?style=for-the-badge&logo=github&logoColor=%23fff&labelColor=%23181717)](https://github.com/jjub0217)
-> Role : Sub Team Leader<br>
+> Role : Sub Team Leader / Front-End Reader<br>
 > Position : Front-End<br>
 > Email : 
 
