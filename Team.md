@@ -7,7 +7,7 @@
 
 ## 🌱 Team Member
 ### 박강빈 
-![position](https://img.shields.io/badge/github-ParkKangbin-blue?style=for-the-badge&logo=github&logoColor=%23fff&labelColor=%23181717)
+[![position](https://img.shields.io/badge/github-ParkKangbin-blue?style=for-the-badge&logo=github&logoColor=%23fff&labelColor=%23181717)](https://github.com/ParkKangbin)
 > Role : Team member
 > Position : Back-End
 > Email : 
