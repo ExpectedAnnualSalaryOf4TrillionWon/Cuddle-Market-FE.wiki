@@ -25,3 +25,13 @@
 - 팀원들과 상의 없이 push나 merge를 하지 않습니다.
 - 시간약속에 늦거나, 사전 알림 없이 정해진 미팅에 불참하지 않습니다.
 
+## 🔩 Dev Rules
+
+### Branch 컨벤션
+| 종류 | 브랜치명 | 예시 | 설명 |
+|------|----------|------|------|
+| **Main** | `main` | `main` | 최종 배포용 브랜치 |
+| **Develop** | `develop` | `develop` | 기능 통합 및 배포 전 작업 브랜치 |
+| **Feature** | `feature/이슈번호-기능명` | `feature/5-signin` | 개별 기능 개발 브랜치 |
+| **Hotfix** | `hotfix-버전` | `hotfix-1.1.4` | 배포 이후 긴급 수정 브랜치 |
+| **Release** | `release-버전` | `release-1.1` | 배포 준비를 위한 브랜치 |
