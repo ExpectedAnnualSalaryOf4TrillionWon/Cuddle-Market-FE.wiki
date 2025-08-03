@@ -6,15 +6,17 @@
 감사합니다!!
 
 ## 🌱 Team Member
-### 박강빈 
-[![position](https://img.shields.io/badge/github-ParkKangbin-blue?style=for-the-badge&logo=github&logoColor=%23fff&labelColor=%23181717)](https://github.com/ParkKangbin)
-> Role : Team member<br>
-> Position : Back-End<br>
-> Email : 
 
 ### 권다연
 [![position](https://img.shields.io/badge/github-Dayeon-blue?style=for-the-badge&logo=github&logoColor=%23fff&labelColor=%23181717)](https://github.com/Dayeon-00)
 > Role : Team Reader<br>
+> Position : Back-End<br>
+> Email : 
+
+
+### 박강빈 
+[![position](https://img.shields.io/badge/github-ParkKangbin-blue?style=for-the-badge&logo=github&logoColor=%23fff&labelColor=%23181717)](https://github.com/ParkKangbin)
+> Role : Team member<br>
 > Position : Back-End<br>
 > Email : 
 
