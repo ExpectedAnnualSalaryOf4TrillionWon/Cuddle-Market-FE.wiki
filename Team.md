@@ -27,9 +27,9 @@
 > Email : 
 
 ### 강주현
-![position](https://img.shields.io/badge/github-ParkKangbin-blue?style=for-the-badge&logo=github&logoColor=%23fff&labelColor=%23181717)
+[![position](https://img.shields.io/badge/github-jjub0217-blue?style=for-the-badge&logo=github&logoColor=%23fff&labelColor=%23181717)](https://github.com/jjub0217)
 > Role : Sub Team Leader<br>
-> Position : Back-End<br>
+> Position : Front-End<br>
 > Email : 
 
 ### 김승원
