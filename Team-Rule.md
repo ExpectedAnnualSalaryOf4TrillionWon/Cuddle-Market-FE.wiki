@@ -86,3 +86,9 @@ Boolean 변수 | is접두사 (isActive)
 비동기 함수 | fetch 접두사 (fetchDat)
 타입스크립트 | type
 
+
+## PR 컨벤션
+- PR 제목<br>
+   - 포지션의 첫글자는 대문자로 작성합니다.<br>
+`[포지션] #PR넘버 / 커밋타입: 커밋메세지`<br>
+( 예시: [Client] #88 / Fix: 기본 CRUD 기능 작성 )
