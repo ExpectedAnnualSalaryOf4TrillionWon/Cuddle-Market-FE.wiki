@@ -28,7 +28,7 @@
 
 ### 강주현
 ![position](https://img.shields.io/badge/github-ParkKangbin-blue?style=for-the-badge&logo=github&logoColor=%23fff&labelColor=%23181717)
-> Role : Team member<br>
+> Role : Sub Team Leader<br>
 > Position : Back-End<br>
 > Email : 
 
