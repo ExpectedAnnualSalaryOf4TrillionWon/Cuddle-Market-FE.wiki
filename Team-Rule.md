@@ -113,13 +113,18 @@ Boolean 변수 | is접두사 (isActive)
 
 
 ## Issue 컨벤션
-
-제목 | 본문
+### Issue 제목
+타입 | 내용
 -- | --
-KPT | 
-task | 마이페이지 API 요청
+[KPT] | 
+[task] | 예시:마이페이지 API 요청
+### Issue 본문
+- 생성해놓은 Issue 템플릿을 사용해주시면 됩니다.
 
-`[title] body`
-( 예시: [Task] 기본 CRUD 기능 작성 )
 
-아래 형식을 복사해 Github Issue 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
+## 디렉토리 구조 컨벤션
+...
+
+## node & npm 버전 통일
+Node 
+NPM 
