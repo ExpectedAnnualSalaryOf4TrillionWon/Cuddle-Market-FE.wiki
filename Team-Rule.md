@@ -94,7 +94,7 @@ Boolean 변수 | is접두사 (isActive)
 ( 예시: [Client] #88 / Fix: 기본 CRUD 기능 작성 )
 - PR 본문<br>
    - 아래 형식을 복사해 Github Pull Request 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
-```text
+   ```text
 ### PR 타입(하나 이상의 PR 타입을 선택해주세요)
 -[] 기능 추가
 -[] 기능 삭제
