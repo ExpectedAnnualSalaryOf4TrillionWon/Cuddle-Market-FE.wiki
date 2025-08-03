@@ -7,9 +7,7 @@
 ## 기획
 
 - [Requirements](Requirements)
-- [DB Schema](DB-Schema)
+- [Flow Chart](Flow-Chart)
 - [Wire Frame](Wire-Frame)
 - [Prototype](Prototype)
 - [Stacks](Stacks)
-- [API](API)
-- [Flow Chart](Flow-Chart)
