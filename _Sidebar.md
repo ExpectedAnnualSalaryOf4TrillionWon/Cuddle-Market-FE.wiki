@@ -1,13 +1,13 @@
 ## Cuddle Market
-- [About](Home)
-- [Team](Team)
-- [Frontend Team Rule](Team-Rule)
+- [About](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-FE/wiki/Home)
+- [Team](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-FE/wiki/Team)
+- [Frontend Team Rule](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-FE/wiki/Team-Rule)
 
 
 ## 기획
 
-- [Requirements](Requirements)
-- [Flow Chart](Flow-Chart)
-- [Wire Frame](Wire-Frame)
-- [Prototype](Prototype)
-- [Stacks](Stacks)
+- [Requirements](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-FE/wiki/Requirements)
+- [Flow Chart](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-FE/wiki/Flow-Chart)
+- [Wire Frame](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-FE/wiki/Wire-Frame)
+- [Prototype](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-FE/wiki/Prototype)
+- [Stacks](https://github.com/ExpectedAnnualSalaryOf4TrillionWon/Cuddle-Market-FE/wiki/Stacks)
