@@ -114,8 +114,12 @@ Boolean 변수 | is접두사 (isActive)
 
 ## Issue 컨벤션
 
-- Issue 제목<br>
+제목 | 본문
+-- | --
+KPT | 
+task | 마이페이지 API 요청
 
-[title] / body
+`[title] body`
+( 예시: [Task] 기본 CRUD 기능 작성 )
 
 아래 형식을 복사해 Github Issue 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
