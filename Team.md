@@ -6,8 +6,7 @@
 감사합니다!!
 
 ## 🌱 Team Member
-### 박강빈
-![position](https://img.shields.io/badge/github-ParkKangbin-blue?style=for-the-badge&logo=github&logoColor=%23fff&labelColor=%23181717)
+### 박강빈 ![position](https://img.shields.io/badge/github-ParkKangbin-blue?style=for-the-badge&logo=github&logoColor=%23fff&labelColor=%23181717)
 
 ### 권다연
 ### 이상민
