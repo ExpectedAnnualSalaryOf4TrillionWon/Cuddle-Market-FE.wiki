@@ -6,4 +6,4 @@
 <img  alt="cuddle-market_design-system_color" src="https://github.com/user-attachments/assets/522a4045-5f9a-4326-abb5-75cecc56d334" />
 
 ### Typography
-<img  alt="cuddle-market_design-system_typo" src="https://github.com/user-attachments/assets/5df53d95-dbca-4ec9-b35d-acf97f460c8e" />
+<img  alt="cuddle-market_design-system_typo" src="https://github.com/user-attachments/assets/1e49d422-a62c-4236-ae74-850601dd76aa" />
