@@ -7,3 +7,6 @@
 
 ### Typography
 <img  alt="cuddle-market_design-system_typo" src="https://github.com/user-attachments/assets/1e49d422-a62c-4236-ae74-850601dd76aa" />
+
+### Layout
+<img  alt="cuddle-market_design-system_layout" src="https://github.com/user-attachments/assets/0278a82d-80c4-4569-8285-3ad984261162" />
