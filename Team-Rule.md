@@ -97,18 +97,18 @@ Boolean 변수 | is접두사 (isActive)
 #### 속성 선언 순서 
 - 속성들은 **레이아웃 관련 → 테두리/배경 → 타이포그래피 → 기타 순**으로 작성합니다.
 
-순서|대표 속성(그룹)|관련 속성 
---|--|--
-1|`display` | `visibility`
-2|`overflow` | - 
-3|`float` | `clear` 
-4|`position` | `top`, `right`, `bottom`, `left`, `z-index`
-5|`width`, `height` | - 
-6|`margin`, `padding` | - 
-7|`border` | - 
-8|`background` | -
-9|`font`, `color` | `letter-spacing`, `text-align`, `text-decoration`, `text-indent`, `vertical-align`, `white-space` 등 
-10|기타 | 위 속성에 해당되지 않는 나머지 속성들 (순서 무관) 
+순서 | 대표 속성(그룹) | 관련 속성 
+-- | -- | --
+1 | `display` | `visibility`
+2 | `overflow` | - 
+3 | `float` | `clear` 
+4 | `position` | `top`, `right`, `bottom`, `left`, `z-index`
+5 | `width`, `height` | - 
+6 | `margin`, `padding` | - 
+7 | `border` | - 
+8 | `background` | -
+9 | `font`, `color` | `letter-spacing`, `text-align`, `text-decoration`, `text-indent`, `vertical-align`, `white-space` 등 
+10 | 기타 | 위 속성에 해당되지 않는 나머지 속성들 (순서 무관) 
 
 > 📌 **정리**  
 > 1 ~ 6:  레이아웃 관련 속성  
