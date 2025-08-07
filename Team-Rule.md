@@ -105,7 +105,7 @@ Boolean 변수 | is접두사 (isActive)
      ex) feat/login -> dev
 
      ### 변경 사항
-     ex) 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.```
+     ex) 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.
 
 ## Issue 컨벤션
 ### Issue 제목
