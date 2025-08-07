@@ -90,7 +90,7 @@ Boolean 변수 | is접두사 (isActive)
 ## PR 컨벤션
 - PR 제목<br>
    - 포지션의 첫글자는 대문자로 작성합니다.<br>
-`[포지션] #PR넘버 / 커밋타입: 커밋메세지`<br>
+`#PR넘버 / 커밋타입: 커밋메세지`<br>
 ( 예시: [Client] #88 / Fix: 기본 CRUD 기능 작성 )
 - PR 본문<br>
    - 아래 형식을 복사해 Github Pull Request 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
