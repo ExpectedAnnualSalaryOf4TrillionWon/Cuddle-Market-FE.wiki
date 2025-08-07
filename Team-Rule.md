@@ -123,7 +123,35 @@ Boolean 변수 | is접두사 (isActive)
 
 
 ## 디렉토리 구조 컨벤션
-...
+```bash
+/src
+├── assets/               # 이미지, 폰트, 글로벌 스타일 등 정적 자원
+├── components/           # 재사용 가능한 공통 컴포넌트들 (Button, Modal 등)
+├── features/             # 각 기능(도메인)별 폴더 (중요!)
+│   ├── auth/             # 로그인, 회원가입, 비밀번호 찾기 등
+│   ├── user/             # 프로필 관리, 마이페이지, 회원 탈퇴 등
+│   ├── products/         # 상품 등록/조회/수정/삭제, 이미지 업로드
+│   ├── search/           # 검색, 필터, 정렬
+│   ├── wishlist/         # 관심목록
+│   ├── comments/         # 댓글 CRUD
+│   └── chat/             # 채팅 기능
+├── pages/                # 라우트 단위 페이지 컴포넌트
+│   ├── Home.tsx
+│   ├── Login.tsx
+│   ├── ProductDetail.tsx
+│   ├── MyPage.tsx
+│   └── ...
+├── routes/               # 라우터 설정 (React Router 등)
+│   └── index.tsx
+├── hooks/                # 커스텀 훅
+├── utils/                # 유틸 함수들 (ex. 날짜 포맷팅, 지역 매핑 등)
+├── constants/            # 고정 상수 (카테고리 목록, 거래 상태 등)
+├── types/                # 타입 정의 (TypeScript 인터페이스 등)
+├── services/             # API 호출 모듈 (ex. Axios 인스턴스 + 각 도메인 API)
+├── store/                # 상태 관리 (Redux/Zustand/Recoil 등)
+├── App.tsx
+└── main.tsx
+```
 
 ## node & npm 버전 통일
 Node <br>
