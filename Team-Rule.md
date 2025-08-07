@@ -32,8 +32,7 @@
 |------|----------|------|------|
 | **Main** | `main` | `main` | 최종 배포용 브랜치 |
 | **Develop** | `develop` | `develop` | 기능 통합 및 배포 전 작업 브랜치 |
-| **Feature** | `feature/기능명` | `feature/signin` | 개별 기능 개발 브랜치. 
-`develop` 브랜치에서 따오는 브랜치. `develop`에 병합  |
+| **Feature** | `feature/기능명` | `feature/signin` | 개별 기능 개발 브랜치. `develop` 브랜치에서 따오는 브랜치. `develop`에 병합  |
 | **Hotfix** | `hotfix-버전` | `hotfix-1.1.4` | 배포 이후 긴급 수정 브랜치 |
 | **Release** | `release-버전` | `release-1.1` | 배포 준비를 위한 브랜치 |
 
