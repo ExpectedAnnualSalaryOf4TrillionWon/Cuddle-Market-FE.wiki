@@ -203,5 +203,5 @@ font-family: 'Cafe24 Oneprettynight', 'Pretendard', 'AppleGothic', sans-serif;
 ```
 
 ## node & npm 버전 통일
-Node <br>
-NPM 
+- Node v22.18.0
+- NPM v10.9.3 
