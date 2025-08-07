@@ -132,7 +132,15 @@ Boolean 변수 | is접두사 (isActive)
   확인
 </button>
 ```
+#### 폰트 패밀리 규칙
 
+- 우리 프로젝트의 기본 폰트는 **카페24 고운밤(Cafe24GowunBatang)** 입니다.
+- 일부 브라우저 또는 환경에서 '고운밤' 폰트가 지원되지 않을 수 있으므로, 대체 폰트로 **Pretendard**, **Apple Gothic**을 사용합니다.
+- 적용 순서는 다음과 같이 설정합니다:
+
+```css
+font-family: 'Cafe24 Oneprettynight', 'Pretendard', 'AppleGothic', sans-serif;
+```
 
 ## PR 컨벤션
 - PR 제목<br>
