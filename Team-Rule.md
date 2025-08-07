@@ -86,6 +86,53 @@ Boolean 변수 | is접두사 (isActive)
 비동기 함수 | fetch 접두사 (fetchDat)
 타입스크립트 | type
 
+### CSS 컨벤션
+
+#### Tailwind CSS 사용 규칙
+
+- 우리 프로젝트에서는 **Tailwind CSS**를 사용합니다.
+- 가능한 한 Tailwind의 유틸리티 클래스를 우선 사용하며, 커스텀 스타일은 최소화합니다.
+
+
+#### 속성 선언 순서 
+- 속성들은 **레이아웃 관련 → 테두리/배경 → 타이포그래피 → 기타 순**으로 작성합니다.
+
+| 순서 | 대표 속성(그룹) | 관련 속성 |
+|------|-----------------|-----------|
+| 1 | `display` | `visibility` |
+| 2 | `overflow` | - |
+| 3 | `float` | `clear` |
+| 4 | `position` | `top`, `right`, `bottom`, `left`, `z-index` |
+| 5 | `width`, `height` | - |
+| 6 | `margin`, `padding` | - |
+| 7 | `border` | - |
+| 8 | `background` | - |
+| 9 | `font`, `color` | `letter-spacing`, `text-align`, `text-decoration`, `text-indent`, `vertical-align`, `white-space` 등 |
+| 10 | 기타 | 위 속성에 해당되지 않는 나머지 속성들 (순서 무관) |
+
+> 📌 **정리**  
+> 1~6: 레이아웃 관련 속성  
+> 7~8: 테두리 및 배경  
+> 9: 폰트 및 타이포그래피  
+> 10: 기타 속성 (애니메이션, 커서, 트랜지션 등)
+
+#### Tailwind 클래스 작성 팁
+
+- 클래스 순서는 필수는 아니나, 다음과 같은 순서를 지향합니다:
+  1. **레이아웃**: `flex`, `grid`, `w-*`, `h-*`, `p-*`, `m-*`, `gap-*` 등
+  2. **정렬/위치**: `justify-*`, `items-*`, `text-*`, `place-*`, `absolute`, `top-*` 등
+  3. **스타일링**: `bg-*`, `border-*`, `rounded-*`, `shadow-*` 등
+  4. **타이포그래피**: `text-*`, `font-*`, `leading-*`, `tracking-*` 등
+  5. **상호작용/기타**: `transition`, `hover:*`, `cursor-*`, `select-*` 등
+
+예시:
+```html
+<!-- Good -->
+<button class="flex items-center justify-center w-full h-12 px-4 bg-blue-500 text-white rounded-md hover:bg-blue-600">
+  확인
+</button>
+```
+
 
 ## PR 컨벤션
 - PR 제목<br>
