@@ -76,7 +76,7 @@ init | 초기화 관련 작업
 -- | --
 상수(Constant) | SCREAMING_SNAKE_CASE (MAX_VALUE, API_URL)
 Boolean 변수 | is접두사 (isActive)
-일반 변수, 함수 | camelCase 사용 (userName, itemList)
+일반 변수, 함수 | camelCase 사용 (userName, itemList, heading1)
 컴포넌트 | PascalCase (UserCard, LoginForm)
 커스텀 훅 | use + PascalCase (useScroll, useAuth)
 배열 | 복수형 사용 (users, items)
