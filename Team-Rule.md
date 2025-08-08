@@ -36,6 +36,15 @@
 | **Hotfix** | `hotfix-버전` | `hotfix-1.1.4` | 배포 이후 긴급 수정 브랜치 |
 | **Release** | `release-버전` | `release-1.1` | 배포 준비를 위한 브랜치 |
 
+각자 기능별로 **로컬에서 브랜치를 생성**하여 작업한 다음 github로 push한 내용은 **PR을 통해 Develop 브랜치로 merge**하게 됩니다. **(직접 push 불가)**
+**merge를 한 후 로컬에서 git checkout develop으로 브랜치 이동을 한다음 git pull origin develop으로 다양한 변경사항을 로컬의 develop 브랜치로 가져오게 됩니다.**
+로컬 develop 브랜치에 pull을 한 다음에는 **반드시 새로운 브랜치부터 임의의 명칭으로라도 생성한 후 이동**합니다. // **git branch 새브랜치명 / git checkout 새브랜치명**
+현재 브랜치의 명칭을 기능에 맞게끔 변경하고 싶다면 다음의 명령어를 사용합니다. // git branch -m 새브랜치명
+
+각 주차 스프레드가 끝난 시점에 develop에서 main으로 PR을 진행합니다.
+
+
+
 ### Commit message 컨벤션
 커밋 메시지는 현재까지의 수정사항을 **한눈에 파악 가능하게** 작성합니다.  <br>
 한 줄만 작성해도 설명이 충분하다면 제목 한줄로도 괜찮습니다.<br> 하지만 어떤 변경 사항이 있는지 맥락과 설명이 필요하다면 본문을 작성할 수 있습니다. <br>
