@@ -32,7 +32,7 @@
 |------|----------|------|------|
 | **Main** | `main` | `main` | 최종 배포용 브랜치 |
 | **Develop** | `develop` | `develop` | 기능 통합 및 배포 전 작업 브랜치 |
-| **Feature** | `feature/기능명` | `feature/signin` | develop 브랜치에서 따오는 브랜치. 기능 범위가 넓을 경우, 범위-세부기능 형태로 작성. 예) feature/common-header  |
+| **Feature** | `feature/기능명` | `feature/signin` | 개별 기능 개발 브랜치. <br> develop 브랜치에서 따오는 브랜치.<br> 기능 범위가 넓을 경우, 범위-세부기능 형태로 작성.<br> 예) feature/common-header  |
 | **Hotfix** | `hotfix-버전` | `hotfix-1.1.4` | 배포 이후 긴급 수정 브랜치 |
 | **Release** | `release-버전` | `release-1.1` | 배포 준비를 위한 브랜치 |
 
