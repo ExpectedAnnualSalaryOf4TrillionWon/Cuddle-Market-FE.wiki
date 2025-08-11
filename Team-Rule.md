@@ -38,9 +38,13 @@
 
 각자 기능별로 **로컬에서 브랜치를 생성**하여 작업한 다음 github로 push한 내용은 **PR을 통해 Develop 브랜치로 merge**하게 됩니다.  
 **(직접 push 불가)**  
-**merge를 한 후 로컬에서 git checkout develop으로 브랜치 이동을 한다음 git pull origin develop으로 다양한 변경사항을 로컬의 develop 브랜치로 가져오게 됩니다.**
-로컬 develop 브랜치에 pull을 한 다음에는 **반드시 새로운 브랜치부터 임의의 명칭으로라도 생성한 후 이동**합니다. // **git branch 새브랜치명 / git checkout 새브랜치명**
-현재 브랜치의 명칭을 기능에 맞게끔 변경하고 싶다면 다음의 명령어를 사용합니다. // git branch -m 새브랜치명
+**merge를 한 후 로컬에서 git checkout develop으로 브랜치 이동을 한다음 git pull origin develop으로 다양한 변경사항을   
+로컬의 develop 브랜치로 가져오게 됩니다.** 로컬 develop 브랜치에 pull을 한 다음에는 **반드시 새로운 브랜치부터 임의의   
+명칭으로라도 생성한 후 이동**합니다.   
+// **git branch 새브랜치명 / git checkout 새브랜치명**
+
+현재 브랜치의 명칭을 기능에 맞게끔 변경하고 싶다면 다음의 명령어를 사용합니다.   
+// git branch -m 새브랜치명
 
 각 주차 스프레드가 끝난 시점에 develop에서 main으로 PR을 진행합니다.
 
