@@ -112,7 +112,7 @@ Boolean 변수 | is접두사 (isActive)
 
 순서 | 대표 속성(그룹) | 관련 속성 
 -- | -- | --
-1 | `display` | `visibility`
+1 | `display` | `block`, `flex`, `grid`, `visibility`
 2 | `overflow` | - 
 3 | `float` | `clear` 
 4 | `position` | `top`, `right`, `bottom`, `left`, `z-index`
