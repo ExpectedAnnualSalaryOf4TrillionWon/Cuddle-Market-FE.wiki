@@ -11,7 +11,8 @@
 
 <details>
   <summary>상품 목록 디테일</summary>
-<div><img alt="상품카드 디테일 (1)" src="https://github.com/user-attachments/assets/8ed2b991-c590-46c2-896c-722a06b1d274" /></div>
+<div><img alt="상품카드 디테일 (2)" src="https://github.com/user-attachments/assets/2dd066bb-0759-43c5-bddd-e054a821edfd" />
+</div>
 </details>
 <details>
 
