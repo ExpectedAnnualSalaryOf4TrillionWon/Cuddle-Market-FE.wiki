@@ -44,3 +44,10 @@
 <div><img alt="로그인 페이지" src="https://github.com/user-attachments/assets/e71fa713-8d33-4ecd-b539-6c673fe38a03" />
 </div>
 </details>
+
+<details>
+  <summary>회원가입 페이지</summary>
+<div><img  alt="회원가입 페이지 (1)" src="https://github.com/user-attachments/assets/44ef2a2b-33ad-4ee2-8c7d-7be246b38cb3" />
+
+</div>
+</details>
