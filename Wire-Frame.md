@@ -28,10 +28,7 @@
 </div>
 </details>
 
-
-
 <details>
-
-  <summary>상품 등록 페이지</summary>
-<div><img alt="판매 게시물 등록 페이지" src="https://github.com/user-attachments/assets/04670fe7-1c8e-45a0-a853-97cb3f27114f" /></div>
+  <summary>마이 페이지</summary>
+<div><img alt="마이 페이지" src="https://github.com/user-attachments/assets/333fe8d1-2046-4054-bf83-df774145626b" /></div>
 </details>
