@@ -1,2 +1,2 @@
 
-<img alt="희망연봉 4조 (3)" src="https://github.com/user-attachments/assets/e72573d9-db61-44e8-8f65-e75a099b9e84" />
+<img alt="희망연봉 4조 (4)" src="https://github.com/user-attachments/assets/0e2c5490-e3a5-4722-b197-73d3b62c61bb" />
