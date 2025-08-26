@@ -24,9 +24,11 @@
 
 <details>
   <summary>판매자 프로필 페이지</summary>
-<div><<img alt="판매자 프로필 페이지" src="https://github.com/user-attachments/assets/633874dc-0833-4f3d-b96d-b929c45b51f5" />
+<div><img alt="판매자 프로필 페이지 (1)" src="https://github.com/user-attachments/assets/296b5265-692b-4414-a88c-0b85e630b2a8" />
 </div>
 </details>
+
+
 
 <details>
 
