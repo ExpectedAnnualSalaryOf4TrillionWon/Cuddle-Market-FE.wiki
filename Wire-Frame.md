@@ -11,9 +11,10 @@
 
 <details>
   <summary>상품 목록 디테일</summary>
-<div><img  alt="상품카드 디테일" src="https://github.com/user-attachments/assets/677bc630-12ff-49ef-b4bd-bcb546e223ae" /></div>
+<div><img alt="상품카드 디테일 (1)" src="https://github.com/user-attachments/assets/8ed2b991-c590-46c2-896c-722a06b1d274" /></div>
 </details>
 <details>
+
 
   <summary>상품 등록 페이지</summary>
 <div><img alt="판매 게시물 등록 페이지" src="https://github.com/user-attachments/assets/04670fe7-1c8e-45a0-a853-97cb3f27114f" /></div>
