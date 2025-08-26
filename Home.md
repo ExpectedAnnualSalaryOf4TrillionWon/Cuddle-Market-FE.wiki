@@ -1,7 +1,7 @@
 # CUDDLE MARKET
 
 <div> 
-<img width="1960" height="980" alt="readme_img" src="https://github.com/user-attachments/assets/424cbca0-4fc9-4a4e-9816-a7be0af66284" />
+<img alt="readme_img" src="https://github.com/user-attachments/assets/424cbca0-4fc9-4a4e-9816-a7be0af66284" />
  </div>
 
 **"더 이상 반려동물 용품은 한 번 쓰고 버리는 물건이 아닙니다."**
