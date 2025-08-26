@@ -10,22 +10,8 @@
 
 </details>
 <details>
-  <summary>위석량</summary>
-  <ul>
-    <li>
-      <a href=https://github.com/Achates09><img src="http://img.shields.io/badge/-Front%20End-black?style=flat-square&logo=github"/><img src="http://img.shields.io/badge/-Wi%20Seok%20Ryang-informational?style=flat-square"/></a> </li>
-    <li>Stack : React, React-Router-Dom, Axios, Redux, SASS</li>
-    <li><span>Area of ​​Responsibility</span></li>
-    <ul>
-      <li>회원가입 페이지 구현</li>
-      <li>유효성 검사</li>
-      <li>검색 페이지 구현</li>
-      <li>장르 컴포넌트 구현</li>
-      <li>redux 상태 관리</li>
-      <li>음원 상세 페이지 구현</li>
-      <li>댓글 기능 구현</li>
-      <li>좋아요 기능 구현</li>
-    </ul>
+  <summary>상품 목록 디테일</summary>
+<div><img  alt="상품카드 디테일" src="https://github.com/user-attachments/assets/677bc630-12ff-49ef-b4bd-bcb546e223ae" /></div>
 </details>
 <details>
   <summary>강주현</summary>
