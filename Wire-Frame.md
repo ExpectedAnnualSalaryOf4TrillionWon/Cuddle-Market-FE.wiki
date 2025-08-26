@@ -16,6 +16,8 @@
 </div>
 </details>
 
+
+
 <details>
   <summary>상품 등록 페이지</summary>
 <div><img alt="판매 게시물 등록 페이지 (1)" src="https://github.com/user-attachments/assets/6074dd94-2621-4d28-9e6b-2b1b06118079" /></div>
@@ -48,6 +50,13 @@
 <details>
   <summary>회원가입 페이지</summary>
 <div><img  alt="회원가입 페이지 (1)" src="https://github.com/user-attachments/assets/44ef2a2b-33ad-4ee2-8c7d-7be246b38cb3" />
-
 </div>
 </details>
+
+<details>
+  <summary>채팅 모달</summary>
+<div><img alt="채팅 모달" src="https://github.com/user-attachments/assets/b9667e17-306c-4640-89ea-a664d130c6f7" />
+</div>
+</details>
+
+
