@@ -6,7 +6,7 @@
 </details>
 <details>
   <summary>상품 상세 페이지</summary>
-<div><img alt="상품 상세 페이지" src="https://github.com/user-attachments/assets/d3b1a0ab-238f-4d6c-8354-740e086bd5c5" /></div>
+<div><img  alt="상품 상세 페이지 (1)" src="https://github.com/user-attachments/assets/ca9c5893-9a9f-4a04-a779-484df7ee60f2" /></div>
 </details>
 
 <details>
