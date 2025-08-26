@@ -60,3 +60,8 @@
 </details>
 
 
+<details>
+  <summary>Nav bar</summary>
+<div><img alt="navbar 구성 요소" src="https://github.com/user-attachments/assets/1b35b05d-3d84-4e06-bddb-09f3ad2d7ae8" />
+</div>
+</details>
