@@ -1,12 +1,14 @@
 # CUDDLE MARKET
 
 <div> 
-<img src="./public/assets/images/readme_img.png" alt="Cuddle Market Logo" width="100%"/> </div>
+<img width="1960" height="980" alt="readme_img" src="https://github.com/user-attachments/assets/424cbca0-4fc9-4a4e-9816-a7be0af66284" />
+ </div>
 
 **"더 이상 반려동물 용품은 한 번 쓰고 버리는 물건이 아닙니다."**
 
 아이처럼 빠르게 성장하는 우리 반려동물들. <br/>
 금세 작아진 옷, 흥미를 잃은 장난감, 한두 번 쓴 캐리어... <br/>
+
 집 한구석에 쌓여가는 용품들을 보며 아까운 마음이 드셨나요? <br/>
 
 **CUDDLE MARKET**은 반려동물을 사랑하는 모든 가족들이 모여
