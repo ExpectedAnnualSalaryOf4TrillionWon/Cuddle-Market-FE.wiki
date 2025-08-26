@@ -32,3 +32,9 @@
   <summary>마이 페이지</summary>
 <div><img alt="마이 페이지" src="https://github.com/user-attachments/assets/333fe8d1-2046-4054-bf83-df774145626b" /></div>
 </details>
+
+<details>
+  <summary>프로필 수정 페이지</summary>
+<div><img alt="회원정보 수정 페이지" src="https://github.com/user-attachments/assets/725f1173-be88-49e1-b8fa-727b6fd17685" />
+</div>
+</details>
