@@ -1,5 +1,5 @@
 ## Link
-[화면정의서](https://www.figma.com/design/KzCKMJ5edFNKsj0IbB3pnk/%EC%BB%A4%EB%93%A4%EB%A7%88%EC%BC%93-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=158-4&p=f&t=JN96IyZfWasnTWfX-0)
+[화면정의서](https://www.figma.com/design/KzCKMJ5edFNKsj0IbB3pnk/%EC%BB%A4%EB%93%A4%EB%A7%88%EC%BC%93-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=264-1556&t=JN96IyZfWasnTWfX-1)
 
 ## Overview
 <img alt="공통 프레임 섹션 (1)" src="https://github.com/user-attachments/assets/2da7821c-db18-4f57-a7b1-81bb23b926a7" />
